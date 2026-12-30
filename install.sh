@@ -3,7 +3,7 @@
 #
 # Works two ways:
 #   1. From a checkout:  sh install.sh [installer args]
-#   2. From the web:     curl -fsSL https://raw.githubusercontent.com/Ai-assistant-KIRA/antigravity-harness/main/install.sh | sh
+#   2. From the web:     curl -fsSL https://raw.githubusercontent.com/redaalaarabi/antigravity-harness/main/install.sh | sh
 #
 # It finds Python 3.10+, downloads the source when it is not run from a
 # checkout, and runs install_plugin.py (which backs up any existing install,
@@ -19,7 +19,7 @@
 #   HARNESS_SOURCE_URL  tar.gz archive to install from (default: main branch)
 set -eu
 
-REPO_TARBALL="https://github.com/Ai-assistant-KIRA/antigravity-harness/archive/refs/heads/main.tar.gz"
+REPO_TARBALL="https://github.com/redaalaarabi/antigravity-harness/archive/refs/heads/main.tar.gz"
 
 say() { printf '[harness] %s\n' "$*"; }
 fail() {

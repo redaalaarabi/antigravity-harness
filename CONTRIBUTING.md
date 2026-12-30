@@ -16,7 +16,7 @@ Requirements: Python 3.10 or newer. There are no third-party runtime
 dependencies.
 
 ```powershell
-git clone https://github.com/Ai-assistant-KIRA/antigravity-harness.git
+git clone https://github.com/redaalaarabi/antigravity-harness.git
 cd antigravity-harness
 python -m unittest discover -s tests -p "test_*.py" -v
 python scripts/stress_test.py --quick

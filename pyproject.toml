@@ -42,10 +42,10 @@ classifiers = [
 harness = "harness.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/Ai-assistant-KIRA/antigravity-harness"
-Repository = "https://github.com/Ai-assistant-KIRA/antigravity-harness"
-Issues = "https://github.com/Ai-assistant-KIRA/antigravity-harness/issues"
-Changelog = "https://github.com/Ai-assistant-KIRA/antigravity-harness/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/redaalaarabi/antigravity-harness"
+Repository = "https://github.com/redaalaarabi/antigravity-harness"
+Issues = "https://github.com/redaalaarabi/antigravity-harness/issues"
+Changelog = "https://github.com/redaalaarabi/antigravity-harness/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["."]
