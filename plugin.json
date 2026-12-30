@@ -6,10 +6,10 @@
   "description": "A self-improving harness for Antigravity: verified lessons, scoped AGENTS.md rules, reusable skills, and searchable memory.",
   "author": {
     "name": "Reda Alaarabi",
-    "url": "https://github.com/Ai-assistant-KIRA"
+    "url": "https://github.com/redaalaarabi"
   },
-  "homepage": "https://github.com/Ai-assistant-KIRA/antigravity-harness",
-  "repository": "https://github.com/Ai-assistant-KIRA/antigravity-harness",
+  "homepage": "https://github.com/redaalaarabi/antigravity-harness",
+  "repository": "https://github.com/redaalaarabi/antigravity-harness",
   "license": "Apache-2.0",
   "keywords": [
     "antigravity",

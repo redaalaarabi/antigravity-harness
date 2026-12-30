@@ -16,7 +16,7 @@ The plugin has no third-party Python dependencies.
 
 Paste this into a new Antigravity conversation:
 
-> Install this Antigravity plugin: https://github.com/Ai-assistant-KIRA/antigravity-harness
+> Install this Antigravity plugin: https://github.com/redaalaarabi/antigravity-harness
 
 The agent follows the "For AI agents" steps in the README:
 
@@ -24,12 +24,12 @@ The agent follows the "For AI agents" steps in the README:
 
    ```powershell
    # Windows
-   powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/Ai-assistant-KIRA/antigravity-harness/main/install.ps1 | iex"
+   powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/redaalaarabi/antigravity-harness/main/install.ps1 | iex"
    ```
 
    ```bash
    # macOS / Linux
-   curl -fsSL https://raw.githubusercontent.com/Ai-assistant-KIRA/antigravity-harness/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/redaalaarabi/antigravity-harness/main/install.sh | sh
    ```
 
 2. It checks the last output line: `HARNESS_INSTALL: ok …` or
@@ -60,7 +60,7 @@ records the interpreter; a raw copy depends on a `python` command being on
 ### Windows PowerShell
 
 ```powershell
-git clone https://github.com/Ai-assistant-KIRA/antigravity-harness.git
+git clone https://github.com/redaalaarabi/antigravity-harness.git
 cd antigravity-harness
 python install_plugin.py --dry-run
 python install_plugin.py
@@ -69,7 +69,7 @@ python install_plugin.py
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/Ai-assistant-KIRA/antigravity-harness.git
+git clone https://github.com/redaalaarabi/antigravity-harness.git
 cd antigravity-harness
 python3 install_plugin.py --dry-run
 python3 install_plugin.py

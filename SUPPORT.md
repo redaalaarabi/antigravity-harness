@@ -40,5 +40,5 @@ the security timeline.
 ## Maintenance
 
 The project is maintained by
-[Reda Alaarabi](https://github.com/Ai-assistant-KIRA). Contributions are
+[Reda Alaarabi](https://github.com/redaalaarabi). Contributions are
 welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).

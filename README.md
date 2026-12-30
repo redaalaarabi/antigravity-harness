@@ -3,7 +3,7 @@
 A self-improving harness plugin for Antigravity. It learns from normal sessions,
 but only keeps lessons that were actually fixed.
 
-[![CI](https://github.com/Ai-assistant-KIRA/antigravity-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/Ai-assistant-KIRA/antigravity-harness/actions/workflows/ci.yml)
+[![CI](https://github.com/redaalaarabi/antigravity-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/redaalaarabi/antigravity-harness/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](pyproject.toml)
 
@@ -47,7 +47,7 @@ That one rule keeps the harness useful:
 
 Paste this into a new Antigravity conversation:
 
-> Install this Antigravity plugin: https://github.com/Ai-assistant-KIRA/antigravity-harness
+> Install this Antigravity plugin: https://github.com/redaalaarabi/antigravity-harness
 
 That is enough. The agent finds the steps below, runs one installer command,
 checks the result, and tells you to restart Antigravity. Requirements: Python
@@ -65,13 +65,13 @@ raw copy does not.
    Windows:
 
    ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/Ai-assistant-KIRA/antigravity-harness/main/install.ps1 | iex"
+   powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/redaalaarabi/antigravity-harness/main/install.ps1 | iex"
    ```
 
    macOS / Linux:
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/Ai-assistant-KIRA/antigravity-harness/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/redaalaarabi/antigravity-harness/main/install.sh | sh
    ```
 
    If you already cloned the repository, run `install.ps1` or `sh install.sh`
@@ -92,7 +92,7 @@ current install first and keeps memory, rules, and skills.
 ### Manual install
 
 ```powershell
-git clone https://github.com/Ai-assistant-KIRA/antigravity-harness.git
+git clone https://github.com/redaalaarabi/antigravity-harness.git
 cd antigravity-harness
 python install_plugin.py --dry-run
 python install_plugin.py
@@ -314,7 +314,7 @@ transcript reads, and SQLite FTS5.
 
 ## Background
 
-Harness² is maintained by [Reda Alaarabi](https://github.com/Ai-assistant-KIRA),
+Harness² is maintained by [Reda Alaarabi](https://github.com/redaalaarabi),
 a software engineer from Rabat, Morocco. He studied software engineering at
 ENSIAS, Mohammed V University, and works on distributed systems, event-driven
 services, and observability.

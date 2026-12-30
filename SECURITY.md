@@ -19,7 +19,7 @@ Use GitHub's private vulnerability reporting:
    reproduction.
 
 If private reporting is unavailable, contact the maintainer through
-[@Ai-assistant-KIRA](https://github.com/Ai-assistant-KIRA) and ask for a private
+[@redaalaarabi](https://github.com/redaalaarabi) and ask for a private
 channel. Do not include secrets in the first message.
 
 I aim to acknowledge a report within **5 business days** and to publish a fix or

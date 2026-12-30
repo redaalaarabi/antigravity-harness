@@ -2,7 +2,7 @@
 #
 # Works two ways:
 #   1. From a checkout:   powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1 [installer args]
-#   2. From the web:      irm https://raw.githubusercontent.com/Ai-assistant-KIRA/antigravity-harness/main/install.ps1 | iex
+#   2. From the web:      irm https://raw.githubusercontent.com/redaalaarabi/antigravity-harness/main/install.ps1 | iex
 #
 # It finds Python 3.10+, downloads the source when it is not run from a
 # checkout, runs install_plugin.py (which backs up any existing install and
@@ -21,7 +21,7 @@ function Install-Harness {
     param([string[]]$InstallerArgs = @())
 
     $ErrorActionPreference = 'Stop'
-    $repoZip = 'https://github.com/Ai-assistant-KIRA/antigravity-harness/archive/refs/heads/main.zip'
+    $repoZip = 'https://github.com/redaalaarabi/antigravity-harness/archive/refs/heads/main.zip'
     $minimum = [Version]'3.10'
 
     function Write-Step([string]$Message) { Write-Host "[harness] $Message" }
