@@ -19,6 +19,7 @@ import hashlib
 import json
 import shutil
 import sqlite3
+import time
 from contextlib import contextmanager
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -255,6 +256,23 @@ def _looks_like_noise(text: str) -> bool:
     return False
 
 
+def _enable_wal(conn: sqlite3.Connection, timeout: float = 8.0) -> None:
+    """Switch to WAL, waiting out other processes.
+
+    SQLite does not run the busy handler for a journal mode change, so
+    concurrent hooks opening a new database would otherwise fail at once.
+    """
+    deadline = time.monotonic() + timeout
+    while True:
+        try:
+            conn.execute("PRAGMA journal_mode=WAL")
+            return
+        except sqlite3.OperationalError as exc:
+            if "locked" not in str(exc) or time.monotonic() >= deadline:
+                raise
+            time.sleep(0.02)
+
+
 class MemoryStore:
     """Manages persistent cross-session memory and the experience library."""
 
@@ -303,7 +321,7 @@ class MemoryStore:
         conn.row_factory = sqlite3.Row
         try:
             if not self.read_only:
-                conn.execute("PRAGMA journal_mode=WAL")
+                _enable_wal(conn)
             conn.execute("PRAGMA busy_timeout=8000")
             conn.execute("PRAGMA foreign_keys=ON")
             yield conn
