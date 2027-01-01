@@ -9,9 +9,9 @@ All notable changes to Harness² are documented here.
 ### Security
 
 - The installers and documentation point at
-  `github.com/redaalaarabi/antigravity-harness`. The previous account name is
-  unclaimed, so a 2.3.0 `install.sh` run outside a checkout downloads from a
-  URL that someone else could take over. Use 2.3.1 or the `main` branch.
+  `github.com/redaalaarabi/antigravity-harness`. The 2.3.0 `install.sh`
+  downloads from the previous account name when run outside a checkout, so use
+  2.3.1 or the `main` branch.
 
 ### Fixed
 
