@@ -4,6 +4,24 @@ All notable changes to Harness² are documented here.
 
 ## Unreleased
 
+## 2.3.1 — 2027-01-01
+
+### Security
+
+- The installers and documentation point at
+  `github.com/redaalaarabi/antigravity-harness`. The previous account name is
+  unclaimed, so a 2.3.0 `install.sh` run outside a checkout downloads from a
+  URL that someone else could take over. Use 2.3.1 or the `main` branch.
+
+### Fixed
+
+- A Stop hook could be skipped with `database is locked` when several
+  conversations opened a new memory database at once.
+
+### Changed
+
+- CI also tests Python 3.14 and 3.15.
+
 ## 2.3.0 — 2026-10-29
 
 Upgrade with `python install_plugin.py` (or the one-line installers below). The
